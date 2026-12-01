@@ -1,7 +1,5 @@
 {
 	"name": "crystal-gem-api",
-	"private": false,
-	"license": "MIT",
 	"version": "1.0.0",
 	"description": "An API for tracking Crystal Gems, Gem Fusions, and Gemsonas.",
 	"keywords": [
@@ -20,6 +18,8 @@
 		"authenticated",
 		"MVC"
 	],
+	"private": false,
+	"license": "MIT",
 	"homepage": "https://projects.nebuloid.dev/crystal-gem-api",
 	"repository": {
 		"type": "git",
@@ -41,20 +41,24 @@
 			"url": "https://droxey.com/"
 		}
 	],
+	"type": "module",
+	"main": "source/index.mjs",
+	"files": [],
 	"engines": {
 		"node": ">=26.0.0 <27.0.0",
 		"npm": ">=5.6.0",
 		"yarn": ">=1.5.1"
 	},
-	"type": "module",
-	"main": "source/index.mjs",
-	"files": [],
 	"scripts": {
 		"start": "node source/index.mjs",
 		"start:debug": "cross-env DEBUG=auth-api-starterpack:* yarn start",
 		"lint": "prettier --check \"source/**/*.mjs\"",
 		"test": "cross-env NODE_ENV=test mocha --extension mjs --ui bdd --reporter spec --colors source/server --recursive",
 		"test:watch": "yarn test -- --watch"
+	},
+	"prettier": {
+		"singleQuote": true,
+		"semi": false
 	},
 	"dependencies": {
 		"cors": "2.8.6",
@@ -74,9 +78,5 @@
 	"resolutions": {
 		"glob": "14.0.6",
 		"minimatch": "11.0.8"
-	},
-	"prettier": {
-		"singleQuote": true,
-		"semi": false
 	}
 }
