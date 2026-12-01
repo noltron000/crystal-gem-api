@@ -56,10 +56,6 @@
 		"test": "cross-env NODE_ENV=test mocha --extension mjs --ui bdd --reporter spec --colors source/server --recursive",
 		"test:watch": "yarn test -- --watch"
 	},
-	"prettier": {
-		"singleQuote": true,
-		"semi": false
-	},
 	"dependencies": {
 		"cors": "2.8.6",
 		"debug": "^4.4.3",
