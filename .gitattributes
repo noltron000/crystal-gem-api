@@ -1,6 +1,15 @@
-# Convert text file line endings to LF.
-* text=auto
-*.mjs text
-# Denote all files that are truly binary and should not be modified.
-*.mp4 binary
+# Auto detect text files and perform LF normalization
+* text=auto eol=lf
+
+# Windows batch scripts only run reliably with CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Images
+*.png binary
 *.jpg binary
+*.jpeg binary
+
+# Video and module files
+*.mp4 binary
+*.mjs text
